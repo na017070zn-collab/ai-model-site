@@ -27,7 +27,7 @@ python3 -m http.server 8000
 
 1. 在 GitHub 创建一个公开仓库，例如 `ai-model-site`。
 2. 推送本目录到仓库 `main` 分支。
-3. 在仓库 `Settings > Pages` 中把 Source 设置为 `GitHub Actions`。
+3. 在仓库 `Settings > Pages` 中把 Source 设置为 `Deploy from a branch`，分支选择 `main`，目录选择 `/ (root)`。
 4. 首次推送后，Actions 会自动构建并发布，访问地址为：
 
 ```text
