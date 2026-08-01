@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI幻觉识别框架 | 网页 PPT</title>
+  <link rel="stylesheet" href="../../assets/mini-slides.css">
+</head>
+<body>
+  <main class="deck" data-mark="11">
+    <a class="back" href="../../models/hallucination-detection/index.html">← 返回模型详情</a>
+    <section class="slide active">
+      <div class="content">
+        <p class="eyebrow">Hallucination Detection</p>
+        <h1>识别 AI 的<br><span class="accent">自信编造</span></h1>
+        <div class="rule"></div>
+        <p class="lead">越流畅、越具体、越高风险的答案，越需要明确验证。</p>
+      </div>
+      <p class="caption">AI 思维模型 · L2 协作认知基础</p>
+    </section>
+    <section class="slide">
+      <div class="content">
+        <p class="eyebrow">Problem</p>
+        <h2>最危险的错误<br>是<span class="accent">像真的</span></h2>
+        <p class="lead">AI 可能生成结构完整、语气自信、但事实不存在的内容。</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="content wide">
+        <p class="eyebrow">Types</p>
+        <h2>三类幻觉</h2>
+        <div class="grid three">
+          <article class="card"><small>Drift</small><h3>漂移型</h3><p>概念和问题慢慢偏离，最后看似相关但已经跑题。</p></article>
+          <article class="card"><small>Confabulation</small><h3>虚构型</h3><p>编造不存在的报告、数据、案例、链接或引用。</p></article>
+          <article class="card"><small>Entrenched</small><h3>固化型</h3><p>被指出错误后继续维护原说法，用解释包装错误。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="content wide">
+        <p class="eyebrow">Method</p>
+        <h2>三步检测法</h2>
+        <div class="grid three">
+          <article class="card"><small>01</small><h3>直觉审查</h3><p>是否过于确定、完整、顺滑？</p></article>
+          <article class="card"><small>02</small><h3>一致性检查</h3><p>换一种问法，结论是否仍一致？</p></article>
+          <article class="card"><small>03</small><h3>来源验证</h3><p>事实、数据、引用是否能被可靠来源确认？</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="content">
+        <p class="eyebrow">Signals</p>
+        <h2>这些内容<br>默认<span class="accent">要核查</span></h2>
+        <ul class="list">
+          <li>具体数字、年份、比例和排名。</li>
+          <li>论文、报告、政策、法规和引用。</li>
+          <li>医疗、法律、金融、安全等高风险建议。</li>
+        </ul>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="content">
+        <p class="eyebrow">Case</p>
+        <h2>查不到的报告<br>不能进<span class="accent">PPT</span></h2>
+        <p class="lead">如果 AI 给出“Gartner 2025 AI 客服采用率”，但报告名称和原始来源都查不到，就不能直接引用。</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="content">
+        <p class="eyebrow">Prompt</p>
+        <h2>一句话启动</h2>
+        <div class="quote">请按漂移型、虚构型、固化型三类风险检查你的回答，并标出需要外部验证的事实。</div>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="content">
+        <p class="eyebrow">Takeaway</p>
+        <h2>让 AI 生成<br>让证据<span class="accent">负责</span></h2>
+      </div>
+    </section>
+    <div class="dots" id="dots"></div>
+    <div class="pager"><span id="pageText">1 / 8</span><button class="nav" id="next" type="button">›</button></div>
+  </main>
+  <script src="../../assets/mini-slides.js"></script>
+</body>
+</html>

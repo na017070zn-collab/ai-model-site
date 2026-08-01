@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI幻觉识别框架 | AI 人机协同模型库</title>
+  <meta name="description" content="识别 AI 漂移型、虚构型和固化型幻觉，用三步法降低被误导的风险。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 11</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/hallucination-detection/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>AI幻觉识别框架</span>
+      </div>
+      <p class="eyebrow">11 · 第2层 协作认知基础</p>
+      <h1 class="page-title">AI幻觉识别框架<br><span class="accent">Hallucination Detection</span></h1>
+      <p class="page-copy">
+        AI 最危险的错误，往往不是明显不知道，而是自信地说错。这个框架帮助你识别 AI 什么时候可能在编造。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/hallucination-detection/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>AI 幻觉不是简单的“回答错了”。它更像是一种语言系统的自洽编造：内容听起来合理，结构完整，语气自信，但关键事实、引用、因果或适用范围可能不存在。</p>
+          <p>在日常写作中，幻觉可能只是小错误；在研究、法律、医疗、财务、产品决策和公共传播中，幻觉会变成真实风险。因此，识别幻觉是使用 AI 的基础素养。</p>
+        </section>
+
+        <section class="panel">
+          <h2>核心洞见</h2>
+          <p>AI 的首要倾向是生成一个“像答案的答案”，而不是自动证明答案是真的。它会在上下文压力下补全空白，也会把不确定内容说得很确定。</p>
+          <p>防幻觉的关键不是永远怀疑 AI，而是分清哪些内容可以直接使用，哪些必须走验证流程。越具体、越新、越专业、越高风险的信息，越需要核查。</p>
+        </section>
+
+        <section class="panel">
+          <h2>三类幻觉</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>漂移型 Drift</strong><p>回答从原问题慢慢偏离，概念、对象或条件被悄悄替换，最后看似相关但已经跑题。</p></div>
+            <div class="domain-item"><strong>虚构型 Confabulation</strong><p>编造不存在的论文、报告、数据、案例、引用、链接或政策条文。</p></div>
+            <div class="domain-item"><strong>固化型 Entrenched</strong><p>当错误被指出后仍继续维护原说法，用新的解释包装旧错误。</p></div>
+            <div class="domain-item"><strong>混合型风险</strong><p>真实信息和虚构细节混在一起，最难被发现，也最容易被转述。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>三步检测法</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>步骤</th>
+                <th>检查什么</th>
+                <th>危险信号</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>直觉审查</td>
+                <td>答案是否过于确定、过于完整、过于顺滑。</td>
+                <td>没有限定条件，却给出绝对结论。</td>
+              </tr>
+              <tr>
+                <td>一致性检查</td>
+                <td>前后说法、数字、概念和条件是否一致。</td>
+                <td>换一种问法后，结论明显变化。</td>
+              </tr>
+              <tr>
+                <td>来源验证</td>
+                <td>事实、数据、引用、链接是否能在可靠来源中找到。</td>
+                <td>来源模糊、链接失效、报告名称查不到。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请检查你刚才的回答是否可能存在 AI 幻觉。请按“漂移型、虚构型、固化型”三类风险逐项自查，标出所有需要外部验证的事实、数据、引用和专有名词，并说明我应该如何核查。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>幻觉识别框架可以降低风险，但不能保证发现所有错误。尤其是真实内容和虚构细节混杂时，需要更系统的信息核查方法配合使用。</p>
+          <p>也不要把幻觉风险理解成“AI 不可信”。更成熟的态度是：让 AI 做它擅长的生成和整理，同时为高风险内容设置明确的验证门槛。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>你询问“2025 年 Gartner 关于 AI 客服采用率的报告数据”，AI 给出一个具体百分比，并引用了看似正式的报告名称。如果直接使用，这个数字可能会进入方案、PPT 和客户汇报。</p>
+          <p>使用三步检测法后，你会发现它的问题：报告名称查不到，百分比没有原始来源，不同追问下年份和数字还会变化。这类内容不能直接引用，只能作为线索，必须回到 Gartner 官网、可信数据库或一手资料中验证。</p>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>11</p>
+          <p><strong>层面：</strong>第2层 · 协作认知基础</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">AI素养</span>
+            <span class="tag">信息核查</span>
+            <span class="tag">批判性思维</span>
+            <span class="tag">职场效率</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a>
+            <a href="../sift-verification/index.html">16 · SIFT信息核查框架</a>
+            <a href="../dual-channel-review/index.html">17 · 双通道审查法</a>
+            <a href="../danger-signals/index.html">19 · 五个危险信号</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · AI幻觉识别框架</div>
+  </footer>
+</body>
+</html>

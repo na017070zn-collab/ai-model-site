@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 人机协同模型库</title>
+  <meta name="description" content="以人的目标和主体性为中心，整理 AI 人机协同的模型、方法和网页演示稿。">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">7 层 · 28 模型</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="#models">模型目录</a>
+        <a class="nav-link" href="#layers">框架</a>
+        <a class="nav-link" href="slides/life-domain-map/index.html">演示样例</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero site-shell">
+      <p class="eyebrow">Human-Centered AI Collaboration</p>
+      <h1>以人的目标和主体性为中心的<br><span class="accent">AI 协同模型库</span></h1>
+      <p class="hero-copy">
+        这个网站用于整理 AI 如何帮助人追求自己认同的目标：从人的目标、赋能场景，到输入质量、输出验证、工作流控制和长期风险治理。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="#models">浏览模型目录</a>
+        <a class="button secondary" href="https://intro-ai-kva6vhiv.manus.space">缘起·为什么如此</a>
+      </div>
+    </section>
+
+    <section class="section site-shell directory-section" id="models">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Model Directory</p>
+          <h2 class="section-title">模型目录</h2>
+        </div>
+        <p class="section-note">先用搜索和领域缩小范围，再通过左侧 7 层框架切换模型。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input class="search" id="searchInput" type="search" placeholder="搜索模型名称、简介、领域，例如：人生设计、积极心理学">
+      </div>
+
+      <div class="tag-filter" id="tagFilter" aria-label="按照领域筛选"></div>
+
+      <div class="catalog-layout">
+        <aside class="framework-panel" id="layers">
+          <div class="framework-head">
+            <p class="eyebrow">Framework</p>
+            <h2 class="section-title">7 个层面</h2>
+            <p class="section-note">从“人要什么”到“如何长期、安全、有益地使用 AI”。</p>
+          </div>
+          <div class="layer-grid" id="layerGrid" aria-label="按照框架层面筛选模型"></div>
+        </aside>
+
+        <section class="catalog-results" aria-label="模型列表">
+          <div class="results-bar">
+            <div>
+              <p class="eyebrow">Selected Layer</p>
+              <h3 id="activeLayerTitle">全部层面</h3>
+              <p id="activeLayerNote">显示全部 28 个模型。</p>
+            </div>
+            <p class="section-note" id="resultCount">28 / 28 个模型</p>
+          </div>
+          <div class="empty" id="emptyState">没有找到匹配的模型，换一个关键词或筛选条件试试。</div>
+          <div class="model-grid" id="modelGrid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 静态原型</div>
+  </footer>
+
+  <script src="assets/models-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

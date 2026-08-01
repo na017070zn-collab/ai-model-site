@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>问题分解法 | AI 人机协同模型库</title>
+  <meta name="description" content="用 MECE 原则把模糊问题拆成清晰、完整、不重叠的小问题。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 12</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/mece-decomposition/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>问题分解法</span>
+      </div>
+      <p class="eyebrow">12 · 第3层 输入与对话质量</p>
+      <h1 class="page-title">问题分解法<br><span class="accent">MECE Principle</span></h1>
+      <p class="page-copy">
+        主题不会产生好答案，清晰的问题才会。问题分解法帮助你把大而模糊的需求，拆成 AI 能逐一处理的小问题。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/mece-decomposition/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>很多人问 AI：“帮我分析市场”“帮我写个方案”。AI 会给出流畅但泛泛的回答，因为你给它的不是一个问题，而是一个主题。</p>
+          <p>问题分解法的价值，是把主题变成结构。拆得越清楚，AI 越能在每个局部给出高质量回答，你也越容易判断它是否遗漏、重复或跑偏。</p>
+        </section>
+
+        <section class="panel">
+          <h2>核心洞见</h2>
+          <p>AI 对“大问题”和“小问题”的回答质量差距很大。让 AI 一步到位回答复杂主题，常常得到的是平均化内容；让 AI 分维度、分步骤回答，才更容易得到可用输出。</p>
+          <p>MECE 的核心是两点：相互独立，完全穷尽。前者避免重复，后者避免遗漏。在真实协作中，“不遗漏”尤其关键，因为漏掉一个关键维度，后面的分析可能都偏了。</p>
+        </section>
+
+        <section class="panel">
+          <h2>五种拆解方法</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>二分法</strong><p>内部/外部、短期/长期、自研/采购，用对立维度快速切开问题。</p></div>
+            <div class="domain-item"><strong>流程法</strong><p>按时间或过程拆解，如发现、定义、开发、交付。</p></div>
+            <div class="domain-item"><strong>公式法</strong><p>把结果拆成变量关系，如收入 = 流量 × 转化率 × 客单价。</p></div>
+            <div class="domain-item"><strong>维度法</strong><p>从产品、用户、渠道、竞品等不同视角看同一问题。</p></div>
+            <div class="domain-item"><strong>矩阵法</strong><p>用两个关键维度交叉分类，如复杂度 × 判断要求。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>拆解三问法</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>追问</th>
+                <th>要拆掉什么</th>
+                <th>怎么做</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>这个问题可以拆成几个独立维度吗？</td>
+                <td>拆广度</td>
+                <td>列出 3-5 个不重叠的关键维度。</td>
+              </tr>
+              <tr>
+                <td>每个维度可以按什么步骤展开？</td>
+                <td>拆深度</td>
+                <td>给每个维度设计 2-4 个子步骤。</td>
+              </tr>
+              <tr>
+                <td>哪个维度最重要，需要优先处理？</td>
+                <td>拆优先级</td>
+                <td>标出最重要的 1-2 个维度先深挖。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请先不要直接回答。请用 MECE 原则帮我把【问题】拆成 3-5 个相互独立、尽量完整的分析维度。每个维度下再给出 2-3 个子问题，并标出优先级最高的维度。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>MECE 是一种理想化结构，真实问题并不总能完全不重叠。不要为了追求形式上的完美分类，牺牲对真实问题的理解。</p>
+          <p>拆解也不能替代判断。你可以让 AI 帮你生成拆法，但最终哪些维度重要、哪些维度应该合并，仍然需要人根据目标和场景决定。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录问题分解法在真实或模拟任务中的使用案例。每个案例单独展开，保留任务背景、拆解过程和最终产出。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 增长问题拆解</span>
+              <h3>从“帮我写个方案”到结构化 AI 协作</h3>
+              <p>把“用户增长变慢”拆成新增、留存、流失三个维度，再让 AI 分别分析趋势、根因和机会。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>12</p>
+          <p><strong>层面：</strong>第3层 · 输入与对话质量</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">问题解决</span>
+            <span class="tag">逻辑思维</span>
+            <span class="tag">项目管理</span>
+            <span class="tag">提示词工程</span>
+            <span class="tag">效率提升</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../double-diamond/index.html">08 · 双钻石模型</a>
+            <a href="../crispe-prompt/index.html">13 · CRISPE提示词框架</a>
+            <a href="../five-stage-workflow/index.html">20 · 五阶段人机工作流</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 问题分解法</div>
+  </footer>
+</body>
+</html>

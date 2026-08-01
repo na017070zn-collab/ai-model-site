@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五个危险信号 | AI 人机协同模型库</title>
+  <meta name="description" content="用五个危险信号判断 AI 输出什么时候需要停下来核查。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 19</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/danger-signals/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>五个危险信号</span>
+      </div>
+      <p class="eyebrow">19 · 第4层 输出验证与判断</p>
+      <h1 class="page-title">五个危险信号<br><span class="accent">Five Red Flags</span></h1>
+      <p class="page-copy">
+        不是 AI 每次都在胡说，但出现这五个信号时，你就要提高警惕，决定是否进入核查、双通道或反向验证。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/danger-signals/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>如果对 AI 的每句话都做完整验证，效率会降到零。你需要一个快速过滤器，判断哪些输出可以轻量使用，哪些必须停下来检查。</p>
+          <p>五个危险信号就是这个过滤器：当它们出现时，说明 AI 输出的风险级别上升，需要调用 SIFT、双通道审查或反向验证。</p>
+        </section>
+
+        <section class="panel">
+          <h2>五个信号</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>无来源</strong><p>AI 给出事实、报告或专家说法，却不能说明如何查证。</p></div>
+            <div class="domain-item"><strong>过度确定</strong><p>对不确定的事说得很绝对，比如“一定会增长 20%”。</p></div>
+            <div class="domain-item"><strong>高风险领域</strong><p>涉及医疗、法律、财务、安全、重大决策等高代价场景。</p></div>
+            <div class="domain-item"><strong>过于流畅</strong><p>回答极其顺滑，但几乎没有限定条件和不确定性表达。</p></div>
+            <div class="domain-item"><strong>无法验证的细节</strong><p>出现具体数字、人名、日期、报告名，但你无法快速验证。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>处理方式</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>危险信号</th>
+                <th>一句话识别</th>
+                <th>你该怎么做</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>无来源</td>
+                <td>AI 说了事实，但没告诉你怎么查。</td>
+                <td>用 SIFT 追溯原始来源。</td>
+              </tr>
+              <tr>
+                <td>过度确定</td>
+                <td>对不确定的事说得很绝对。</td>
+                <td>用反向验证挑战结论。</td>
+              </tr>
+              <tr>
+                <td>高风险领域</td>
+                <td>按它做错了会有严重后果。</td>
+                <td>双通道验证，并咨询真人专家。</td>
+              </tr>
+              <tr>
+                <td>过于流畅</td>
+                <td>你只是因为它说得好而相信。</td>
+                <td>提醒自己：流畅不是证据。</td>
+              </tr>
+              <tr>
+                <td>无法验证细节</td>
+                <td>细节很具体，但来源不明。</td>
+                <td>挑关键细节追溯，查不到就删。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请检查以下 AI 输出是否出现五个危险信号：无来源、过度确定、高风险领域、过于流畅、无法验证的细节。请逐项标注风险等级，并建议使用 SIFT、双通道审查或反向验证。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>危险信号不是错误判定器，而是风险提示器。出现信号不代表内容一定错，只代表你不应该直接使用。</p>
+          <p>相反，没有出现危险信号也不代表内容一定可靠。它只是帮助你把有限的验证精力优先放到更高风险的地方。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录通过危险信号识别 AI 高风险输出，并选择验证方法的案例。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 高风险输出识别</span>
+              <h3>一段“很专业”的建议，为什么不能直接用？</h3>
+              <p>用五个危险信号检查一段 AI 生成的财务建议，识别无来源、过度确定和高风险领域三重风险。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>19</p>
+          <p><strong>层面：</strong>第4层 · 输出验证与判断</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">信息核查</span>
+            <span class="tag">AI素养</span>
+            <span class="tag">批判性思维</span>
+            <span class="tag">风险管理</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../hallucination-detection/index.html">11 · AI幻觉识别框架</a>
+            <a href="../sift-verification/index.html">16 · SIFT信息核查框架</a>
+            <a href="../dual-channel-review/index.html">17 · 双通道审查法</a>
+            <a href="../reverse-verification/index.html">18 · 反向验证法</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 五个危险信号</div>
+  </footer>
+</body>
+</html>

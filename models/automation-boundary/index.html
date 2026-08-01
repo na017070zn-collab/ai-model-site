@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>自动化边界判断 | AI 人机协同模型库</title>
+  <meta name="description" content="用四条红线判断哪些任务不能交给 AI 全权自动化。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="site-shell topbar-inner"><a class="brand" href="../../index.html"><span class="brand-mark">AI</span><span class="brand-name">人机协同模型库</span><span class="brand-note">模型 23</span></a><nav class="nav" aria-label="主导航"><a class="nav-link" href="../../index.html#layers">框架</a><a class="nav-link" href="../../index.html#models">模型目录</a><a class="nav-link" href="../../slides/automation-boundary/index.html">网页 PPT</a></nav></div></header>
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb"><a href="../../index.html">首页</a><span>/</span><a href="../../index.html#models">模型目录</a><span>/</span><span>自动化边界判断</span></div>
+      <p class="eyebrow">23 · 第5层 工作流与决策控制</p>
+      <h1 class="page-title">自动化边界判断<br><span class="accent">Automation Boundary</span></h1>
+      <p class="page-copy">有些事 AI 不是不能做，而是不应该全权做。自动化边界判断帮助你画出不可越过的红线。</p>
+      <div class="hero-actions"><a class="button" href="../../slides/automation-boundary/index.html">打开网页 PPT</a><a class="button secondary" href="../../index.html#models">返回模型目录</a></div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel"><h2>为什么重要</h2><p>人机分工矩阵告诉你任务怎么分配，但有些任务即使 AI 能做，也不应该让它全权处理。因为错一次的后果可能无法承受。</p><p>自动化边界判断不是能力评估，而是责任和风险评估：如果一件事做错了，你不能找 AI 负责，那就不能把最终决策交给 AI。</p></section>
+        <section class="panel"><h2>四条红线</h2><div class="domain-list"><div class="domain-item"><strong>不可逆后果</strong><p>生命安全、重大经济损失、法律诉讼等核心判断不能全自动化。</p></div><div class="domain-item"><strong>道德责任</strong><p>解雇、资源分配、停止服务等需要责任承担的选择必须由人做。</p></div><div class="domain-item"><strong>身份与关系</strong><p>个人信仰、自我认同、亲密关系等不能交给 AI 替你定义。</p></div><div class="domain-item"><strong>AI 自认不可靠</strong><p>最新政策、第一手经验、专业判断不足时，必须回到权威来源或真人专家。</p></div></div></section>
+        <section class="panel">
+          <h2>红线速查</h2>
+          <table class="model-table"><thead><tr><th>场景</th><th>所属红线</th><th>底线</th></tr></thead><tbody><tr><td>医疗建议</td><td>不可逆后果</td><td>AI 可做信息参考，不能替代医生诊断。</td></tr><tr><td>员工绩效/去留</td><td>道德责任</td><td>AI 可整理数据，管理者必须决策。</td></tr><tr><td>价值观与人生选择</td><td>身份与关系</td><td>AI 可提问引导，不能替你定义。</td></tr><tr><td>最新法规政策</td><td>AI 自认不可靠</td><td>必须以官方原文为准。</td></tr></tbody></table>
+          <div class="prompt-box"><strong>提示词模板</strong><p>请判断这个任务是否适合自动化。请按四条红线检查：不可逆后果、道德责任、身份关系、AI 无法保证准确。最后给出自动化等级：可全自动、需 HITL、禁止全自动化。</p></div>
+        </section>
+        <section class="panel"><h2>局限与偏差</h2><p>红线不是为了拒绝 AI，而是为了让 AI 在合适的位置发挥作用。很多红线任务仍然可以让 AI 做信息整理、草稿生成和风险提示。</p><p>边界会随组织、行业和法规变化。越高风险的领域，越需要把边界写成制度，而不是靠个人自觉。</p></section>
+        <section class="panel"><h2>实战案例库</h2><p>这里收录判断任务是否可以自动化、是否需要 HITL 或是否禁止全自动化的案例。</p><div class="case-library"><a class="case-card" href="cases/case-01/index.html"><span class="case-card-meta">案例 01 · 绩效评估自动化</span><h3>AI 能给绩效排序，但能决定去留吗？</h3><p>用四条红线判断绩效评估中哪些部分可自动化，哪些必须由管理者负责。</p></a></div></section>
+      </article>
+      <aside class="side"><section class="panel"><h3>模型信息</h3><p><strong>编号：</strong>23</p><p><strong>层面：</strong>第5层 · 工作流与决策控制</p><p><strong>状态：</strong>已完成</p><p><strong>领域：</strong></p><div class="model-tags"><span class="tag">AI治理</span><span class="tag">决策控制</span><span class="tag">风险管理</span><span class="tag">伦理</span></div></section><section class="panel"><h3>关联模型</h3><div class="related-list"><a href="../human-in-the-loop/index.html">22 · HITL人在回路原则</a><a href="../agency-protection/index.html">03 · 主体性保护模型</a><a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a><a href="../human-ai-division/index.html">10 · 人机分工矩阵</a></div></section></aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="site-shell">AI 人机协同模型库 · 自动化边界判断</div></footer>
+</body>
+</html>

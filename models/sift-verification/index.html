@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIFT信息核查框架 | AI 人机协同模型库</title>
+  <meta name="description" content="用 SIFT 四步法对 AI 输出中的事实、数据和引用做外部核查。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 16</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/sift-verification/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>SIFT信息核查框架</span>
+      </div>
+      <p class="eyebrow">16 · 第4层 输出验证与判断</p>
+      <h1 class="page-title">SIFT信息核查框架<br><span class="accent">SIFT Framework</span></h1>
+      <p class="page-copy">
+        AI 给出事实、数字和引用时，不要靠直觉判断真假。SIFT 用四个动作，把“看起来可信”变成“可以核查”。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/sift-verification/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>很多错误信息之所以能骗过人，不是因为人不聪明，而是因为人习惯“坐在原地想”。在不熟悉的领域，直觉和常识往往不够用。</p>
+          <p>SIFT 的核心是用行动代替猜测：先停下来，再查来源、找其他报道、追溯原文。尤其面对 AI 输出时，它是防止幻觉和误引的基础动作。</p>
+        </section>
+
+        <section class="panel">
+          <h2>四个步骤</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>Stop 停下来</strong><p>遇到震惊、愤怒或非常确定的说法时，先暂停，不要直接相信或转发。</p></div>
+            <div class="domain-item"><strong>Investigate 查来源</strong><p>搜索发布者、机构、作者背景，先判断“谁在说”。</p></div>
+            <div class="domain-item"><strong>Find 找其他报道</strong><p>看是否有多个独立来源确认同一事实，避免孤证。</p></div>
+            <div class="domain-item"><strong>Trace 追溯原文</strong><p>顺着引用链找到第一手报告、论文、公告或原始数据。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>使用速查</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>场景</th>
+                <th>重点动作</th>
+                <th>判断标准</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>AI 给出数据</td>
+                <td>完整执行 SIFT</td>
+                <td>能否找到原始报告或官方数据。</td>
+              </tr>
+              <tr>
+                <td>行业报告引用</td>
+                <td>查来源 + 追溯原文</td>
+                <td>报告是否真实存在，表述是否被误读。</td>
+              </tr>
+              <tr>
+                <td>社交媒体信息</td>
+                <td>先停下来</td>
+                <td>情绪越强烈，越要暂停核查。</td>
+              </tr>
+              <tr>
+                <td>文章或汇报引用</td>
+                <td>追溯原文</td>
+                <td>引用前必须确认第一手来源。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请把你刚才回答中所有事实、数据、引用和专有名词列成核查清单。对每一项标注：需要查来源、需要找其他报道、还是需要追溯原文。不要替我编造来源。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>SIFT 适合快速核查，但高风险决策仍需要更深入的专业验证。法律、医疗、投资等领域，外部核查只是起点，不是终点。</p>
+          <p>来源权威不等于内容正确。权威报告也可能被断章取义，所以查完来源后，还要追溯原文中的具体表述。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录对 AI 输出、行业数据、社交媒体信息和引用来源的核查案例。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · AI报告数据核查</span>
+              <h3>70% 社交媒体购物数据是否可信？</h3>
+              <p>用 SIFT 核查 AI 给出的 DHL/eMarketer 数据，确认数据含义，并删除未核实来源。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>16</p>
+          <p><strong>层面：</strong>第4层 · 输出验证与判断</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">信息素养</span>
+            <span class="tag">批判性思维</span>
+            <span class="tag">职场效率</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../hallucination-detection/index.html">11 · AI幻觉识别框架</a>
+            <a href="../dual-channel-review/index.html">17 · 双通道审查法</a>
+            <a href="../danger-signals/index.html">19 · 五个危险信号</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · SIFT信息核查框架</div>
+  </footer>
+</body>
+</html>

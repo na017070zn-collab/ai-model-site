@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI能力边界模型 | AI 人机协同模型库</title>
+  <meta name="description" content="用五条裂缝理解 AI 的锯齿状能力边界，判断何处可加速、何处必须核查。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 09</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/ai-capability-boundary/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>AI能力边界模型</span>
+      </div>
+      <p class="eyebrow">09 · 第2层 协作认知基础</p>
+      <h1 class="page-title">AI能力边界模型<br><span class="accent">Capability Boundary</span></h1>
+      <p class="page-copy">
+        AI 的能力不是一条平滑边界，而是锯齿状的：有些地方强得惊人，有些地方看似会做却极易出错。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/ai-capability-boundary/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>很多人对 AI 的判断会在两个极端之间摇摆：要么觉得它无所不能，要么因为它犯过错就完全不信任。真正有效的人机协作，需要更细的能力地图。</p>
+          <p>AI 的输出常常很流畅，这会让人误以为它理解了事实、因果和现实情境。能力边界模型的作用，就是帮你识别哪些地方可以放心加速，哪些地方必须让人检查或接管。</p>
+        </section>
+
+        <section class="panel">
+          <h2>核心洞见</h2>
+          <p>AI 擅长模式识别、语言生成、结构化表达和大规模重组，但它不天然等于事实验证、责任判断、现实感知和价值选择。</p>
+          <p>判断 AI 能不能做一件事，不要只看它“能不能说出来”，还要看这件事是否要求真实准确、因果理解、现实约束和最终责任。</p>
+        </section>
+
+        <section class="panel">
+          <h2>五条能力裂缝</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>流畅性 ≠ 准确性</strong><p>说得自然，不代表事实正确。越像专家口吻，越需要核查关键事实。</p></div>
+            <div class="domain-item"><strong>模式匹配 ≠ 因果理解</strong><p>AI 可以找到相似模式，但不一定理解真实因果链条和干预后果。</p></div>
+            <div class="domain-item"><strong>知识检索 ≠ 知识验证</strong><p>它可以给出信息线索，但来源、时效和真实性需要外部验证。</p></div>
+            <div class="domain-item"><strong>生成能力 ≠ 评判能力</strong><p>能生成很多方案，不等于能判断哪一个真正适合你的情境。</p></div>
+            <div class="domain-item"><strong>文本智能 ≠ 世界智能</strong><p>AI 处理的是符号和文本，不等于拥有现场经验、身体感知和组织政治判断。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>四个使用区域</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>区域</th>
+                <th>适合任务</th>
+                <th>协作方式</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>加速区</td>
+                <td>整理、改写、摘要、分类、初稿。</td>
+                <td>让 AI 直接做，人快速检查格式和方向。</td>
+              </tr>
+              <tr>
+                <td>核查区</td>
+                <td>事实、数据、引用、法规、专业结论。</td>
+                <td>AI 给线索，人用可靠来源验证。</td>
+              </tr>
+              <tr>
+                <td>协同区</td>
+                <td>方案设计、分析判断、复杂写作。</td>
+                <td>AI 生成备选，人选择、改写和情境化。</td>
+              </tr>
+              <tr>
+                <td>人类主导区</td>
+                <td>价值选择、责任承担、关系沟通、重大决策。</td>
+                <td>人做最终判断，AI 只做准备和反思辅助。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请帮我判断这个任务处在 AI 能力边界的哪个区域：加速区、核查区、协同区或人类主导区。请说明判断理由，指出 AI 可能出错的地方，并给出我应该如何验证或接管。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>三问法</h2>
+          <p>第一，任务是否主要是识别和重组已有模式？如果是，AI 通常能带来明显加速。第二，任务是否要求“真的对”而不是“看起来像对”？如果是，就要进入核查区。第三，任务是否依赖具体现实情境、价值判断或责任承担？如果是，人必须主导。</p>
+          <p>这三问可以放在每次使用 AI 前快速判断：这件事是让 AI 直接做、让 AI 帮我做，还是只让 AI 做准备？</p>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>AI 的能力边界会随着模型、工具和接入数据变化而变化，所以这个模型不是固定清单，而是一套判断方法。</p>
+          <p>同一个任务在不同场景下也会改变区域。写一封内部邮件可能是加速区，写一封涉及法律责任的客户邮件就会进入核查区甚至人类主导区。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>一位产品经理让 AI 帮忙写用户协议摘要。AI 很快生成了清晰、友好的解释文本，看起来完全可以直接放进产品页面。但用能力边界模型判断后，这个任务不只是“改写”，还涉及法律准确性和责任承担，因此从加速区进入了核查区。</p>
+          <p>最后的做法是：AI 只负责把复杂条款翻译成用户能理解的草稿，法务负责核对关键表述，产品经理负责确认用户场景和展示方式。AI 提高了表达效率，但没有替代专业判断和责任确认。</p>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>09</p>
+          <p><strong>层面：</strong>第2层 · 协作认知基础</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">AI素养</span>
+            <span class="tag">人机交互</span>
+            <span class="tag">职场效率</span>
+            <span class="tag">产品设计</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../human-ai-division/index.html">10 · 人机分工矩阵</a>
+            <a href="../hallucination-detection/index.html">11 · AI幻觉识别框架</a>
+            <a href="../sift-verification/index.html">16 · SIFT信息核查框架</a>
+            <a href="../automation-boundary/index.html">23 · 自动化边界判断</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · AI能力边界模型</div>
+  </footer>
+</body>
+</html>

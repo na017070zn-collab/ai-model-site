@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私与敏感度分级模型 | AI 人机协同模型库</title>
+  <meta name="description" content="把信息分为四级敏感度，判断哪些可以给 AI，哪些必须脱敏或禁止输入。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="site-shell topbar-inner"><a class="brand" href="../../index.html"><span class="brand-mark">AI</span><span class="brand-name">人机协同模型库</span><span class="brand-note">模型 27</span></a><nav class="nav" aria-label="主导航"><a class="nav-link" href="../../index.html#layers">框架</a><a class="nav-link" href="../../index.html#models">模型目录</a><a class="nav-link" href="../../slides/privacy-sensitivity/index.html">网页 PPT</a></nav></div></header>
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb"><a href="../../index.html">首页</a><span>/</span><a href="../../index.html#models">模型目录</a><span>/</span><span>隐私与敏感度分级模型</span></div>
+      <p class="eyebrow">27 · 第6层 长期成长与风险治理</p>
+      <h1 class="page-title">隐私与敏感度分级模型<br><span class="accent">Privacy & Sensitivity</span></h1>
+      <p class="page-copy">不是所有信息都可以给 AI 看。输入之前，先判断它属于哪个敏感度级别。</p>
+      <div class="hero-actions"><a class="button" href="../../slides/privacy-sensitivity/index.html">打开网页 PPT</a><a class="button secondary" href="../../index.html#models">返回模型目录</a></div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>当 AI 深度进入工作和生活，你输入的内容会从公开资料扩展到工作讨论、个人想法、客户信息、财务数据和他人隐私。</p>
+          <p>隐私与敏感度分级模型不是让你害怕使用 AI，而是让你在输入之前多一道判断：哪些可以直接发，哪些要脱敏，哪些绝对不能发。</p>
+        </section>
+
+        <section class="panel">
+          <h2>四级分级</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>L1 可公开</strong><p>公开文章、通用知识、已公开公司信息。可以放心给 AI。</p></div>
+            <div class="domain-item"><strong>L2 一般隐私</strong><p>未公开工作讨论、个人日程、一般偏好和观点。可以给 AI，但建议不关联真实姓名。</p></div>
+            <div class="domain-item"><strong>L3 敏感信息</strong><p>身份证号、银行账户、家庭住址、未公开业务数据、密码。不要直接给 AI，必要时先脱敏。</p></div>
+            <div class="domain-item"><strong>L4 高度敏感</strong><p>他人隐私、受法律保护的数据、商业机密合同、支付凭证。绝对不要给通用 AI。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>输入前速查</h2>
+          <table class="model-table">
+            <thead><tr><th>判断问题</th><th>如果答案是“会”</th><th>处理方式</th></tr></thead>
+            <tbody>
+              <tr><td>别人看到这段对话，我会不安吗？</td><td>可能包含 L3 以上信息</td><td>先删除、改写或脱敏。</td></tr>
+              <tr><td>里面有真实身份、账号或联系方式吗？</td><td>可能涉及个人隐私</td><td>替换为代号或泛化描述。</td></tr>
+              <tr><td>泄露后会造成法律、经济或关系损害吗？</td><td>可能是 L4</td><td>不要输入通用 AI，使用合规工具。</td></tr>
+            </tbody>
+          </table>
+          <div class="prompt-box"><strong>提示词模板</strong><p>请帮我判断以下材料的隐私敏感度。按 L1-L4 标注每类信息，并告诉我哪些可以直接给 AI、哪些需要脱敏、哪些不应输入。</p></div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>分级不能替代组织制度和法律合规。涉及医疗、金融、法律、未成年人、客户数据和商业秘密时，应优先遵循所在组织和行业要求。</p>
+          <p>脱敏也不是万能的。如果多条信息组合后可以重新识别个人或组织，仍然可能构成敏感信息。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录把资料交给 AI 前如何做隐私分级、脱敏和边界判断的案例。</p>
+          <div class="case-library"><a class="case-card" href="cases/case-01/index.html"><span class="case-card-meta">案例 01 · 项目资料分级</span><h3>把项目资料发给 AI 前先做四级分级</h3><p>从一份项目材料中拆出可公开、一般隐私、敏感和高度敏感信息。</p></a></div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel"><h3>模型信息</h3><p><strong>编号：</strong>27</p><p><strong>层面：</strong>第6层 · 长期成长与风险治理</p><p><strong>状态：</strong>已完成</p><p><strong>领域：</strong></p><div class="model-tags"><span class="tag">信息安全</span><span class="tag">隐私保护</span><span class="tag">AI素养</span><span class="tag">数据治理</span></div></section>
+        <section class="panel"><h3>关联模型</h3><div class="related-list"><a href="../long-term-memory-context/index.html">26 · 长期记忆与个人上下文模型</a><a href="../automation-boundary/index.html">23 · 自动化边界判断</a><a href="../agency-protection/index.html">03 · 主体性保护模型</a></div></section>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="site-shell">AI 人机协同模型库 · 隐私与敏感度分级模型</div></footer>
+</body>
+</html>

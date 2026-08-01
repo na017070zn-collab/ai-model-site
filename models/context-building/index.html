@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>上下文构建法 | AI 人机协同模型库</title>
+  <meta name="description" content="选择、组织、压缩和验证上下文，让 AI 理解真实任务背景。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 14</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/context-building/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>上下文构建法</span>
+      </div>
+      <p class="eyebrow">14 · 第3层 输入与对话质量</p>
+      <h1 class="page-title">上下文构建法<br><span class="accent">Context Engineering</span></h1>
+      <p class="page-copy">
+        AI 懂很多，但不知道你的前因后果。上下文构建法帮助你把任务背景、约束和关键差异讲清楚。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/context-building/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>没有上下文时，AI 会用“一般情况”来回答你的问题。它可能结构完整、语言流畅，但和你的团队、产品、受众、限制条件不匹配。</p>
+          <p>上下文构建的核心不是把所有信息都塞给 AI，而是选择对任务真正有影响的信息，并用清晰结构呈现。</p>
+        </section>
+
+        <section class="panel">
+          <h2>核心洞见</h2>
+          <p>上下文质量决定了 AI 回答的天花板。提示词措辞可以改善执行，但如果缺少必要背景，AI 只能给出通用答案。</p>
+          <p>好的上下文是差异化的：告诉 AI 你和默认情况哪里不同、受众有什么特殊、约束是什么、已有信息有哪些。</p>
+        </section>
+
+        <section class="panel">
+          <h2>四步法</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>Select 选择</strong><p>从所有资料中选出必须和有益的信息，删掉可有可无的信息。</p></div>
+            <div class="domain-item"><strong>Structure 结构</strong><p>用标题、列表、表格组织信息，把关键信息放在开头或结尾。</p></div>
+            <div class="domain-item"><strong>Compress 压缩</strong><p>把冗长背景压缩成清晰短句，减少噪音和注意力分散。</p></div>
+            <div class="domain-item"><strong>Validate 验证</strong><p>检查 AI 是否知道谁、什么情况、限制、目标和判断标准。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>问诊法</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>自问</th>
+                <th>合格标准</th>
+                <th>不合格怎么办</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>AI 知道它要扮演什么角色吗？</td>
+                <td>角色、领域和能力边界清楚。</td>
+                <td>补上 CRISPE 的角色要素。</td>
+              </tr>
+              <tr>
+                <td>AI 知道具体情况吗？</td>
+                <td>有场景、数据、受众和约束。</td>
+                <td>补充和“一般情况”不同的背景。</td>
+              </tr>
+              <tr>
+                <td>信息位置合适吗？</td>
+                <td>重点信息在开头或结尾。</td>
+                <td>重新排序，给关键信息加标题。</td>
+              </tr>
+              <tr>
+                <td>有没有无用信息？</td>
+                <td>每条信息都服务于任务。</td>
+                <td>删除和任务无关的背景。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请先根据以下上下文完成任务。背景：【背景】；受众：【受众】；关键数据：【数据】；限制条件：【限制】；目标：【目标】。如果你发现上下文不足，请先列出缺失信息，不要直接编造。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>构建高质量上下文的前提，是你自己对任务足够清楚。如果你不清楚目标、受众或限制，AI 也很难替你补全。</p>
+          <p>上下文太多也会造成问题。信息越多，噪音越多，AI 越可能忽略放在中间的关键信息。结构化和压缩同样重要。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录上下文构建法在写作、分析、决策和跨领域任务中的应用案例。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 新闻稿上下文</span>
+              <h3>从“写一份报告”到“建一个信息管道”</h3>
+              <p>用选择、结构、压缩和验证四步，让 AI 写出面向 B2B 工业软件老客户的发布会邮件。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>14</p>
+          <p><strong>层面：</strong>第3层 · 输入与对话质量</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">提示词工程</span>
+            <span class="tag">AI素养</span>
+            <span class="tag">职场效率</span>
+            <span class="tag">RAG</span>
+            <span class="tag">沟通技巧</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../crispe-prompt/index.html">13 · CRISPE提示词框架</a>
+            <a href="../mece-decomposition/index.html">12 · 问题分解法</a>
+            <a href="../socratic-questioning/index.html">15 · 苏格拉底追问法</a>
+            <a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 上下文构建法</div>
+  </footer>
+</body>
+</html>

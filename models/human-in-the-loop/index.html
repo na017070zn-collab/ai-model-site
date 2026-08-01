@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HITL人在回路原则 | AI 人机协同模型库</title>
+  <meta name="description" content="在 AI 工作流中设置目标、判断和最终输出三个人工必审节点。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="site-shell topbar-inner"><a class="brand" href="../../index.html"><span class="brand-mark">AI</span><span class="brand-name">人机协同模型库</span><span class="brand-note">模型 22</span></a><nav class="nav" aria-label="主导航"><a class="nav-link" href="../../index.html#layers">框架</a><a class="nav-link" href="../../index.html#models">模型目录</a><a class="nav-link" href="../../slides/human-in-the-loop/index.html">网页 PPT</a></nav></div></header>
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb"><a href="../../index.html">首页</a><span>/</span><a href="../../index.html#models">模型目录</a><span>/</span><span>HITL人在回路原则</span></div>
+      <p class="eyebrow">22 · 第5层 工作流与决策控制</p>
+      <h1 class="page-title">HITL人在回路原则<br><span class="accent">Human-in-the-Loop</span></h1>
+      <p class="page-copy">AI 可以跑得很快，但关键节点上必须由人踩刹车、换方向或确认放行。HITL 帮你在流程里保留人的位置。</p>
+      <div class="hero-actions"><a class="button" href="../../slides/human-in-the-loop/index.html">打开网页 PPT</a><a class="button secondary" href="../../index.html#models">返回模型目录</a></div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel"><h2>为什么重要</h2><p>AI 在多数情况下表现优秀，但在少数情况下会自信地犯错。真正危险的不是 AI 出错，而是系统里没有人有机会发现、阻止或修正错误。</p><p>HITL 的核心不是“所有东西都让人看一遍”，而是在可能产生不可逆后果的节点上，必须留一个人的位置。</p></section>
+        <section class="panel"><h2>三大必审节点</h2><div class="domain-list"><div class="domain-item"><strong>目标设定</strong><p>任务目标是否正确，必须由人确认。AI 可以提问，但不能替人定义目标。</p></div><div class="domain-item"><strong>关键判断</strong><p>涉及价值、风险、道德和责任的判断，必须由人做最终确认。</p></div><div class="domain-item"><strong>最终输出</strong><p>对外发布、影响他人或进入决策链的输出，必须有人审查批准。</p></div><div class="domain-item"><strong>责任闭环</strong><p>如果出事需要有人负责，那么放行节点就必须有人参与。</p></div></div></section>
+        <section class="panel">
+          <h2>必审速查</h2>
+          <table class="model-table"><thead><tr><th>节点</th><th>人要确认什么</th><th>常用配套模型</th></tr></thead><tbody><tr><td>目标设定</td><td>这个任务目标对吗？</td><td>双钻石模型、主体性保护模型</td></tr><tr><td>关键判断</td><td>AI 的判断合理吗？风险可接受吗？</td><td>人机分工矩阵、OODA循环</td></tr><tr><td>最终输出</td><td>能否对外发布或进入决策？</td><td>SIFT、双通道审查法</td></tr></tbody></table>
+          <div class="prompt-box"><strong>提示词模板</strong><p>请帮我识别这个 AI 工作流中的 HITL 节点。请标出哪些步骤可以自动执行，哪些步骤必须由人确认，以及每个人工确认节点要检查什么。</p></div>
+        </section>
+        <section class="panel"><h2>局限与偏差</h2><p>HITL 不是把效率重新拖回人工时代。它要求的是关键节点人工把关，而不是所有细节都人工处理。</p><p>如果人工审核只是形式上点一下“通过”，HITL 就失效了。每个必审节点都需要明确检查标准和责任人。</p></section>
+        <section class="panel"><h2>实战案例库</h2><p>这里收录在 AI 工作流中设置人工审核节点的案例。</p><div class="case-library"><a class="case-card" href="cases/case-01/index.html"><span class="case-card-meta">案例 01 · 对外邮件发布</span><h3>AI 写完客户邮件后，谁来放行？</h3><p>在 AI 生成客户邮件后设置事实、语气、风险和最终发送四个把关点。</p></a></div></section>
+      </article>
+      <aside class="side"><section class="panel"><h3>模型信息</h3><p><strong>编号：</strong>22</p><p><strong>层面：</strong>第5层 · 工作流与决策控制</p><p><strong>状态：</strong>已完成</p><p><strong>领域：</strong></p><div class="model-tags"><span class="tag">决策控制</span><span class="tag">AI治理</span><span class="tag">质量管理</span><span class="tag">工作流设计</span></div></section><section class="panel"><h3>关联模型</h3><div class="related-list"><a href="../agency-protection/index.html">03 · 主体性保护模型</a><a href="../automation-boundary/index.html">23 · 自动化边界判断</a><a href="../five-stage-workflow/index.html">20 · 五阶段人机工作流</a><a href="../ooda-loop/index.html">21 · OODA循环</a></div></section></aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="site-shell">AI 人机协同模型库 · HITL人在回路原则</div></footer>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRISPE提示词框架 | AI 人机协同模型库</title>
+  <meta name="description" content="用 CRISPE 五要素写出结构化提示词。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 13</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/crispe-prompt/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>CRISPE提示词框架</span>
+      </div>
+      <p class="eyebrow">13 · 第3层 输入与对话质量</p>
+      <h1 class="page-title">CRISPE提示词框架<br><span class="accent">Prompt Framework</span></h1>
+      <p class="page-copy">
+        好提示词不是越长越好，而是该有的信息都有。CRISPE 把提示词拆成五个要素，让 AI 更清楚你要什么。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/crispe-prompt/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>很多提示词只写了“帮我做什么”，却没有告诉 AI 以什么角色、基于什么背景、用什么风格、输出几个版本。AI 只能猜。</p>
+          <p>CRISPE 的价值，是把一段混在一起的需求拆成可检查的五个字段。不是让提示词变复杂，而是让必要信息不再遗漏。</p>
+        </section>
+
+        <section class="panel">
+          <h2>五个要素</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>CR · 角色与能力</strong><p>告诉 AI 它应该从哪个专家视角回答。</p></div>
+            <div class="domain-item"><strong>I · 背景信息</strong><p>提供任务相关的场景、对象、数据和限制。</p></div>
+            <div class="domain-item"><strong>S · 任务指令</strong><p>明确要 AI 做什么，用动词开头，避免模糊措辞。</p></div>
+            <div class="domain-item"><strong>P · 风格与语气</strong><p>控制输出的语气、长度、结构和使用场景。</p></div>
+            <div class="domain-item"><strong>E · 多版本输出</strong><p>要求不同方向、不同假设或不同版本，而不只是一个答案。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>填空法</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>要素</th>
+                <th>你要填写的问题</th>
+                <th>常见遗漏</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CR</td>
+                <td>我希望 AI 扮演什么角色？</td>
+                <td>角色太泛，如“专家”。</td>
+              </tr>
+              <tr>
+                <td>I</td>
+                <td>AI 回答前需要知道什么背景？</td>
+                <td>没有给业务和受众信息。</td>
+              </tr>
+              <tr>
+                <td>S</td>
+                <td>我具体要 AI 做什么？</td>
+                <td>只说“帮我看看”。</td>
+              </tr>
+              <tr>
+                <td>P</td>
+                <td>回答应该是什么风格？</td>
+                <td>语气、字数、格式没说。</td>
+              </tr>
+              <tr>
+                <td>E</td>
+                <td>我要几个方向或版本？</td>
+                <td>只要一个答案，选择空间太小。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>（CR）你是【角色】。（I）背景是【背景】。（S）请你完成【任务】，重点关注【维度】。（P）输出风格为【风格/格式/长度】。（E）请给出【数量】个不同版本或方向，并说明各自适用场景。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>CRISPE 更适合单次任务提示，不完全覆盖复杂多轮协作。遇到长任务时，还需要结合上下文构建和追问法。</p>
+          <p>角色设定也不是魔法。错误角色、过度角色化或不熟悉领域的角色，都可能让 AI 输出更像“专家腔”，但不一定更可靠。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录 CRISPE 在提示词改写、方案生成和分析任务中的应用案例。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 提示词升级</span>
+              <h3>从一句话指令到结构化提示词</h3>
+              <p>把“帮我分析周活下降”升级成包含角色、背景、任务、风格和多版本的完整提示词。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>13</p>
+          <p><strong>层面：</strong>第3层 · 输入与对话质量</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">提示词工程</span>
+            <span class="tag">AI素养</span>
+            <span class="tag">职场效率</span>
+            <span class="tag">沟通技巧</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../mece-decomposition/index.html">12 · 问题分解法</a>
+            <a href="../context-building/index.html">14 · 上下文构建法</a>
+            <a href="../socratic-questioning/index.html">15 · 苏格拉底追问法</a>
+            <a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · CRISPE提示词框架</div>
+  </footer>
+</body>
+</html>

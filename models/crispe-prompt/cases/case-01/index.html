@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>从一句话指令到结构化提示词 | CRISPE案例</title>
+  <meta name="description" content="CRISPE 实战案例：把一句话指令升级成五要素完整提示词。">
+  <link rel="stylesheet" href="../../../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">案例 01</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../index.html">CRISPE</a>
+        <a class="nav-link" href="../../../../slides/crispe-prompt/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html">CRISPE提示词框架</a>
+        <span>/</span>
+        <span>案例 01</span>
+      </div>
+      <p class="eyebrow">第3层 · CRISPE提示词框架 · 实战案例库</p>
+      <h1 class="page-title">从一句话指令<br><span class="accent">到结构化提示词</span></h1>
+      <p class="page-copy">把“帮我分析周活下降”升级为包含角色、背景、任务、风格和多版本输出的完整提示词。</p>
+      <div class="hero-actions">
+        <a class="button secondary" href="../../index.html">返回 CRISPE</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article case-article">
+        <section class="panel">
+          <h2>案例背景</h2>
+          <p><strong>案例类型：</strong>虚构演示案例，仅用于展示方法。</p>
+          <p>你是一名产品经理，想让 AI 帮你分析为什么产品的周活跃用户连续 3 周下降。</p>
+        </section>
+
+        <section class="panel">
+          <h2>低质量版本</h2>
+          <blockquote>帮我分析一下为什么周活跃用户在下降。</blockquote>
+          <p>这个提示词只有任务，没有角色、背景、风格和输出要求。AI 通常会给出十条通用原因，每条都可以套在任何产品上。</p>
+        </section>
+
+        <section class="panel">
+          <h2>CRISPE 版本</h2>
+          <p><strong>CR：</strong>你是一名有 8 年经验的 B2B SaaS 产品增长专家。</p>
+          <p><strong>I：</strong>我们是面向中小企业的人事管理 SaaS，MAU 约 30 万。最近 3 周，周活从 8.5 万下降到 7.2 万，同期上线了智能排班功能。</p>
+          <p><strong>S：</strong>请从新功能影响、渠道变化、季节性因素三个维度分析可能原因，每个维度给出至少 2 个假设。</p>
+          <p><strong>P：</strong>简洁但具体，每个假设附带一句“验证该假设需要什么数据”。</p>
+          <p><strong>E：</strong>给出最可能原因、第二可能原因和一个黑马假设。</p>
+        </section>
+
+        <section class="panel">
+          <h2>案例启发</h2>
+          <p>CRISPE 的关键不是让提示词变长，而是把 AI 执行任务所需的信息补齐。角色让回答更专业，背景让回答更贴合，风格让输出更可用，多版本让你有选择。</p>
+          <p>当 AI 的回答“不够好”时，可以反查五要素：到底缺了角色、背景、任务细节、风格，还是版本要求？</p>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>案例信息</h3>
+          <p><strong>案例编号：</strong>01</p>
+          <p><strong>所属模型：</strong>13 · CRISPE提示词框架</p>
+          <p><strong>所属层面：</strong>第3层 · 输入与对话质量</p>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · CRISPE提示词框架 · 案例 01</div>
+  </footer>
+</body>
+</html>

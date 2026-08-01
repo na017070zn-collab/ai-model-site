@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工作与任务增强模型 | AI 人机协同模型库</title>
+  <meta name="description" content="把工作分成转移、协作和专注三层，让 AI 增强人而不是替代人。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 06</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/work-task-augmentation/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>工作与任务增强模型</span>
+      </div>
+      <p class="eyebrow">06 · 第1层 三大赋能场景</p>
+      <h1 class="page-title">工作与任务增强模型<br><span class="accent">Work Augmentation</span></h1>
+      <p class="page-copy">
+        AI 不是来替你做所有工作，而是帮你把低价值事务转移出去，让你把时间放回判断、创造、沟通和责任上。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/work-task-augmentation/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>如果你只是让 AI 更快地做原来的事，你得到的是加速，不一定是增强。真正的增强，是重新设计工作：哪些交给 AI，哪些和 AI 一起做，哪些必须由人亲自完成。</p>
+          <p>工作增强的关键不是让 AI 做得更多，而是让人做得更好。AI 帮你释放时间和精力，人则专注于更高价值的判断、创造、关系和决策。</p>
+        </section>
+
+        <section class="panel">
+          <h2>核心洞见</h2>
+          <p>增强不是自动发生的。把 AI 塞进旧流程，可能只会增加验证和修改成本。你需要主动设计人机分工，让 AI 的产出刚好接住你下一步的判断。</p>
+          <p>未来更稀缺的能力，不是“用 AI 更快地做事”，而是知道什么事应该自己来做。你的经验、视角、伦理判断和责任承担，是 AI 无法替代的核心价值。</p>
+        </section>
+
+        <section class="panel">
+          <h2>工作增强三层模型</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>转移层 Transfer</strong><p>规则清晰、结果可验证、不需要深度判断的任务，交给 AI 做，人快速检查。</p></div>
+            <div class="domain-item"><strong>协作层 Collaborate</strong><p>AI 负责生成、整理和备选方案，人负责判断、选择、调整和情境化。</p></div>
+            <div class="domain-item"><strong>专注层 Focus</strong><p>涉及责任、创造、共情和关键判断的任务，由人亲自完成，AI 只做准备。</p></div>
+            <div class="domain-item"><strong>分工界面</strong><p>关键不是简单二分，而是明确 AI 做到哪一步、人从哪一步接手。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>三层标记法</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>层级</th>
+                <th>标记</th>
+                <th>处理方式</th>
+                <th>例子</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>转移层</td>
+                <td>△</td>
+                <td>直接排给 AI，完成后快速检查。</td>
+                <td>会议纪要、翻译、格式化、数据清洗。</td>
+              </tr>
+              <tr>
+                <td>协作层</td>
+                <td>◇</td>
+                <td>AI 做生成和整理，人做判断和调整。</td>
+                <td>报告初稿、数据分析、方案备选。</td>
+              </tr>
+              <tr>
+                <td>专注层</td>
+                <td>○</td>
+                <td>人自己做，AI 只做信息准备。</td>
+                <td>战略优先级、客户沟通、复杂冲突处理。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请帮我把今天的任务按“转移层、协作层、专注层”分类。判断标准是：规则清晰且可验证的放转移层；需要 AI 生成但我判断的放协作层；涉及责任、创造、沟通和最终判断的放专注层。请输出每个任务的建议分工和我需要检查的风险点。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>三层分类是理想化的，真实任务往往混合多个层级。一个分析报告可能包含数据整理、初稿生成、结论判断三个不同层次。</p>
+          <p>转移层不等于扔给 AI 不管，协作层不等于人和 AI 各做一半，专注层也不等于完全不用 AI。关键是把分工边界设计清楚。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>一位运营负责人每周花 2 小时写周报。重新设计流程后，他每天用 5 分钟语音记录当天关键事项，AI 自动整理成周报初稿，这是转移层。周三他检查遗漏、加入业务判断和上下文，这是协作层。</p>
+          <p>周报里“下周关键优先级”部分仍由他自己确定，这是专注层。结果不是 AI 替他写了一切，而是他从执行者变成判断者，2 小时压缩到 20 分钟，注意力回到了真正需要他的地方。</p>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>06</p>
+          <p><strong>层面：</strong>第1层 · 三大赋能场景</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">工作效能</span>
+            <span class="tag">任务管理</span>
+            <span class="tag">项目管理</span>
+            <span class="tag">知识工作</span>
+            <span class="tag">职场效率</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../agency-protection/index.html">03 · 主体性保护模型</a>
+            <a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a>
+            <a href="../human-ai-division/index.html">10 · 人机分工矩阵</a>
+            <a href="../five-stage-workflow/index.html">20 · 五阶段人机工作流</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 工作与任务增强模型</div>
+  </footer>
+</body>
+</html>

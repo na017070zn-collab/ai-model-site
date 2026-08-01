@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>双钻石模型 | AI 人机协同模型库</title>
+  <meta name="description" content="在用 AI 解决问题前，先确认问题本身是否被定义正确。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 08</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/double-diamond/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>双钻石模型</span>
+      </div>
+      <p class="eyebrow">08 · 第2层 协作认知基础</p>
+      <h1 class="page-title">双钻石模型<br><span class="accent">Double Diamond</span></h1>
+      <p class="page-copy">
+        很多 AI 协作失败，不是因为答案不够快，而是因为一开始就解决了错误的问题。双钻石模型帮助你先找对问题，再做对解法。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/double-diamond/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>AI 很擅长快速生成方案、整理材料、拆解任务，这会让人产生一种错觉：只要开始得够快，就能更快到达结果。但如果问题定义错了，越快生成，越容易把错误方向做得更精致。</p>
+          <p>双钻石模型提醒我们：问题解决分成两个阶段。第一个钻石是在问题空间中发散和收敛，确认真正的问题；第二个钻石是在方案空间中发散和收敛，找到合适的解法。</p>
+        </section>
+
+        <section class="panel">
+          <h2>核心洞见</h2>
+          <p>AI 可以扩大你的思考范围，但不能自动保证你在正确的问题上努力。它能帮你发现线索、整理现象、生成假设，却需要人来判断什么问题真正值得解决。</p>
+          <p>在人机协作中，人最重要的工作不是每一步都亲自做，而是在关键节点上进行收敛：确认问题、确认标准、确认方案、确认责任。</p>
+        </section>
+
+        <section class="panel">
+          <h2>四个阶段</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>发现 Discover</strong><p>尽可能收集现象、需求、痛点、限制和相关背景。AI 适合做资料搜集、访谈问题生成和初步归类。</p></div>
+            <div class="domain-item"><strong>定义 Define</strong><p>从大量信息中收敛出真正要解决的问题，明确对象、边界、成功标准和优先级。</p></div>
+            <div class="domain-item"><strong>发展 Develop</strong><p>围绕清晰问题生成多个解决路径，让 AI 提供备选方案、风险清单和组合方式。</p></div>
+            <div class="domain-item"><strong>交付 Deliver</strong><p>选择方案并落地验证，形成可执行计划、最小试点、反馈机制和迭代节奏。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>四问检查法</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>阶段</th>
+                <th>关键问题</th>
+                <th>AI 适合做什么</th>
+                <th>人必须判断什么</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>发现</td>
+                <td>我们看到了哪些现象？</td>
+                <td>收集、整理、分类、补充视角。</td>
+                <td>哪些信息真实重要，哪些只是噪音。</td>
+              </tr>
+              <tr>
+                <td>定义</td>
+                <td>真正的问题是什么？</td>
+                <td>重述问题、提出假设、对比定义。</td>
+                <td>最终的问题边界和优先级。</td>
+              </tr>
+              <tr>
+                <td>发展</td>
+                <td>有哪些可能解法？</td>
+                <td>生成方案、组合路径、列风险。</td>
+                <td>哪些方案符合目标、资源和价值。</td>
+              </tr>
+              <tr>
+                <td>交付</td>
+                <td>如何验证有效？</td>
+                <td>拆计划、写清单、设计反馈。</td>
+                <td>何时推进、停止或调整。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请用双钻石模型帮我分析这个问题。先不要直接给解决方案。请先进入“发现”和“定义”阶段：整理现象、识别利益相关者、提出 3 种可能的问题定义，并说明每种定义会导向什么不同解法。等我确认问题定义后，再进入方案阶段。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>双钻石不是线性流程，真实项目经常需要在四个阶段之间来回切换。交付阶段发现效果不好，可能要回到定义阶段重新理解问题。</p>
+          <p>这个模型也不意味着永远要做很重的前期分析。小任务可以快速走一遍四问，大项目才需要完整展开。关键是不要让 AI 的生成速度掩盖了问题定义的质量。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录双钻石模型在真实或模拟项目中的使用案例。每个案例会单独展开，保留场景、过程、AI 使用方式和最终产出。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 产品需求澄清</span>
+              <h3>一个产品需求，从模糊到清晰</h3>
+              <p>从“我们需要一个 AI 客服系统”的模糊诉求出发，先用发现与定义阶段确认真正问题，再进入方案开发与交付。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>08</p>
+          <p><strong>层面：</strong>第2层 · 协作认知基础</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">问题解决</span>
+            <span class="tag">设计思维</span>
+            <span class="tag">需求分析</span>
+            <span class="tag">项目管理</span>
+            <span class="tag">AI协作</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a>
+            <a href="../human-ai-division/index.html">10 · 人机分工矩阵</a>
+            <a href="../mece-decomposition/index.html">12 · 问题分解法</a>
+            <a href="../five-stage-workflow/index.html">20 · 五阶段人机工作流</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 双钻石模型</div>
+  </footer>
+</body>
+</html>

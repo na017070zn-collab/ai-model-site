@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>双通道审查法 | AI 人机协同模型库</title>
+  <meta name="description" content="用第二个独立通道验证 AI 输出，发现分歧和盲区。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 17</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/dual-channel-review/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>双通道审查法</span>
+      </div>
+      <p class="eyebrow">17 · 第4层 输出验证与判断</p>
+      <h1 class="page-title">双通道审查法<br><span class="accent">Dual-Channel Review</span></h1>
+      <p class="page-copy">
+        当 AI 的结论没有外部原文可查时，你需要第二个独立通道：换模型、换角色、换方法，看看结论是否仍然站得住。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/dual-channel-review/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>SIFT 适合核查外部事实，但很多 AI 输出没有原始来源，比如策略建议、推理结论、定制方案和复杂判断。此时，你需要另一个独立通道来验证。</p>
+          <p>双通道审查法的重点不是“两个 AI 都说对所以一定对”，而是通过一致和分歧，知道哪里可以更信，哪里必须由人亲自判断。</p>
+        </section>
+
+        <section class="panel">
+          <h2>三种模式</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>双模型验证</strong><p>用不同供应商或不同模型独立审查同一内容，最能暴露模型盲区。</p></div>
+            <div class="domain-item"><strong>双角色验证</strong><p>同一模型切换为审稿人、拥护者、风险官等不同角色审查。</p></div>
+            <div class="domain-item"><strong>双步验证</strong><p>先正向生成，再从反向推演或风险视角重新审查。</p></div>
+            <div class="domain-item"><strong>分歧标记</strong><p>两个通道不一致时，不急着选边，而是把分歧点交给人判断。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>使用速查</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>场景</th>
+                <th>推荐模式</th>
+                <th>具体动作</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>低风险草稿</td>
+                <td>双步验证</td>
+                <td>先写，再换角度自审。</td>
+              </tr>
+              <tr>
+                <td>方案或报告</td>
+                <td>双角色验证</td>
+                <td>先当审稿人，再当拥护者反驳审稿意见。</td>
+              </tr>
+              <tr>
+                <td>决策依据或对外发布</td>
+                <td>双模型验证</td>
+                <td>用两个不同模型独立审查。</td>
+              </tr>
+              <tr>
+                <td>两个通道有分歧</td>
+                <td>人工判断</td>
+                <td>标记分歧点，补证据或由负责人决策。</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请作为独立审查通道，不要默认认可原答案。请从事实准确性、推理链条、遗漏风险和结论适用边界四个方面审查以下内容，并标出你和原答案可能存在的分歧。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>双通道能降低风险，但不能保证正确。两个模型也可能共享相同训练偏差，尤其是在热门但错误的网络叙述上。</p>
+          <p>双通道的价值在于暴露问题，而不是替人做最终决定。遇到高风险输出，仍需要专业人士或权威来源介入。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录用双模型、双角色或双步骤审查 AI 输出的案例。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 方案审查</span>
+              <h3>一份市场方案，先审稿再反驳</h3>
+              <p>让 AI 先作为审稿人找漏洞，再作为方案拥护者反驳，最后把无法反驳的内容标为确认缺陷。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>17</p>
+          <p><strong>层面：</strong>第4层 · 输出验证与判断</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">信息核查</span>
+            <span class="tag">AI素养</span>
+            <span class="tag">批判性思维</span>
+            <span class="tag">质量管理</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../sift-verification/index.html">16 · SIFT信息核查框架</a>
+            <a href="../reverse-verification/index.html">18 · 反向验证法</a>
+            <a href="../danger-signals/index.html">19 · 五个危险信号</a>
+            <a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 双通道审查法</div>
+  </footer>
+</body>
+</html>

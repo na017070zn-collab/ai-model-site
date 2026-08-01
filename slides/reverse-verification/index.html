@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>反向验证法 | 网页 PPT</title>
+  <link rel="stylesheet" href="../../assets/mini-slides.css">
+</head>
+<body>
+  <main class="deck" data-mark="18">
+    <a class="back" href="../../models/reverse-verification/index.html">← 返回模型详情</a>
+    <section class="slide active"><div class="content"><p class="eyebrow">Reverse Verification</p><h1>不要问对不对<br>要问<span class="accent">哪里会错</span></h1><div class="rule"></div><p class="lead">让 AI 进入找漏洞模式，而不是自我确认模式。</p></div><p class="caption">AI 思维模型 · L4 输出验证与判断</p></section>
+    <section class="slide"><div class="content"><p class="eyebrow">Problem</p><h2>“你确定吗”<br>通常没用</h2><p class="lead">AI 可能只是用更确定的语气重复原答案。</p></div></section>
+    <section class="slide"><div class="content wide"><p class="eyebrow">Three Steps</p><h2>反向验证三步</h2><div class="grid three"><article class="card"><small>01</small><h3>分离</h3><p>换会话、换模型或换角色。</p></article><article class="card"><small>02</small><h3>反向</h3><p>要求找漏洞，不是评价质量。</p></article><article class="card"><small>03</small><h3>迭代</h3><p>修复后再验证一轮。</p></article></div></div></section>
+    <section class="slide"><div class="content"><p class="eyebrow">Prompt Shift</p><h2>把问题<br>反过来问</h2><ul class="list"><li>不是：这个方案好吗？</li><li>而是：它最可能因为什么失败？</li><li>不是：数据准确吗？</li><li>而是：哪条数据最可疑？</li></ul></div></section>
+    <section class="slide"><div class="content"><p class="eyebrow">Use</p><h2>越重要的输出<br>越要<span class="accent">压力测试</span></h2><p class="lead">方案、数据、推理、公开内容，都适合先让 AI 从反方向打一遍。</p></div></section>
+    <section class="slide"><div class="content"><p class="eyebrow">Case</p><h2>假设方案会失败<br>原因是什么？</h2><p class="lead">失败路径往往比温和建议更能暴露关键风险。</p></div></section>
+    <section class="slide"><div class="content"><p class="eyebrow">Prompt</p><h2>一句话启动</h2><div class="quote">请假设以下内容至少存在 3 个问题，从事实、逻辑、遗漏和风险角度找漏洞。</div></div></section>
+    <section class="slide"><div class="content"><p class="eyebrow">Takeaway</p><h2>找漏洞<br>不是否定，是<span class="accent">加固</span></h2></div></section>
+    <div class="dots" id="dots"></div>
+    <div class="pager"><span id="pageText">1 / 8</span><button class="nav" id="next" type="button">›</button></div>
+  </main>
+  <script src="../../assets/mini-slides.js"></script>
+</body>
+</html>

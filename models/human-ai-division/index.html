@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>人机分工矩阵 | AI 人机协同模型库</title>
+  <meta name="description" content="用复杂度和判断要求两个维度，判断哪些任务交给 AI，哪些由人主导。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 10</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/human-ai-division/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>人机分工矩阵</span>
+      </div>
+      <p class="eyebrow">10 · 第2层 协作认知基础</p>
+      <h1 class="page-title">人机分工矩阵<br><span class="accent">Task Allocation</span></h1>
+      <p class="page-copy">
+        不是所有任务都应该交给 AI，也不是所有任务都必须由人亲自完成。分工的关键，是同时看任务复杂度和判断要求。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/human-ai-division/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>很多人在使用 AI 时只有一个问题：“这件事 AI 能不能做？”但更好的问题是：“这件事应该让 AI 做到哪一步？”因为同一项工作里，可能同时包含机械处理、结构化分析、经验判断和责任决策。</p>
+          <p>人机分工矩阵提供一张任务地图，帮助你把任务拆到合适颗粒度，再决定 AI 全权处理、AI 辅助、人类主导，还是暂时不适合交给 AI。</p>
+        </section>
+
+        <section class="panel">
+          <h2>核心洞见</h2>
+          <p>分工不是按职业来分，而是按任务属性来分。一个“写报告”的任务中，资料整理可以由 AI 加速，初稿可以人机协作，结论和责任则需要人来把关。</p>
+          <p>判断分工时最重要的两个维度是：任务复杂度有多高，最终判断是否依赖人的经验、价值、责任和真实情境。</p>
+        </section>
+
+        <section class="panel">
+          <h2>二维矩阵</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>复杂度</th>
+                <th>判断要求</th>
+                <th>推荐分工</th>
+                <th>典型任务</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>低</td>
+                <td>低</td>
+                <td>AI 全权处理，人抽查。</td>
+                <td>格式整理、摘要、翻译、分类。</td>
+              </tr>
+              <tr>
+                <td>高</td>
+                <td>低</td>
+                <td>AI 批量处理，人设规则。</td>
+                <td>数据清洗、资料聚类、流程拆解。</td>
+              </tr>
+              <tr>
+                <td>低</td>
+                <td>高</td>
+                <td>AI 提供参考，人做判断。</td>
+                <td>敏感措辞、客户回复、优先级选择。</td>
+              </tr>
+              <tr>
+                <td>高</td>
+                <td>高</td>
+                <td>人类主导，AI 做辅助。</td>
+                <td>战略决策、组织变革、复杂谈判。</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="panel">
+          <h2>两问法</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>规则和方法是否确定？</strong><p>如果规则清楚、步骤稳定、结果容易检查，AI 可以承担更多执行。如果规则模糊，就需要人先定义方法。</p></div>
+            <div class="domain-item"><strong>最终判断是否有客观标准？</strong><p>如果标准明确，AI 可以接近独立完成。如果依赖价值、经验、关系和风险承担，人必须保留最终判断。</p></div>
+            <div class="domain-item"><strong>先拆小再分工</strong><p>不要把一个大任务整体交给 AI。先拆成子任务，再分别判断每个子任务落在哪个象限。</p></div>
+            <div class="domain-item"><strong>定义交接点</strong><p>明确 AI 输出什么，人从哪里接手，以及哪些结果必须复核。</p></div>
+          </div>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请把这个任务拆成子任务，并用“复杂度 × 判断要求”的人机分工矩阵分类。每个子任务请给出推荐分工、AI 可交付物、人需要检查或决策的部分，以及主要风险。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>矩阵只能帮助判断分工，不能替代专业审查。尤其在医疗、法律、金融、隐私和安全等高风险领域，即使任务看起来简单，也需要提高人工复核等级。</p>
+          <p>随着工具能力变化，同一任务的位置也会变化。你需要定期复盘哪些任务已经可以转移给 AI，哪些任务因为风险上升反而应该收回来。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>团队要做一次用户留存数据分析。如果把整个任务交给 AI，很容易得到一份看似完整但未经验证的结论。用分工矩阵拆开后，数据清洗和指标整理属于低判断任务，可以让 AI 或脚本处理；维度分析和异常发现属于协作任务，AI 提供候选线索。</p>
+          <p>但“用户为什么流失”和“下一步产品要改什么”属于高判断任务，需要结合用户访谈、产品策略和业务约束，由人类主导。AI 的价值是把线索摆出来，而不是替团队承担决策。</p>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>10</p>
+          <p><strong>层面：</strong>第2层 · 协作认知基础</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">AI素养</span>
+            <span class="tag">任务管理</span>
+            <span class="tag">团队协作</span>
+            <span class="tag">工作流设计</span>
+            <span class="tag">效率提升</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../ai-capability-boundary/index.html">09 · AI能力边界模型</a>
+            <a href="../double-diamond/index.html">08 · 双钻石模型</a>
+            <a href="../human-in-the-loop/index.html">22 · HITL人在回路原则</a>
+            <a href="../automation-boundary/index.html">23 · 自动化边界判断</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 人机分工矩阵</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五阶段人机工作流 | AI 人机协同模型库</title>
+  <meta name="description" content="把一个任务拆成五个阶段，安排 AI 介入和人的主导节点。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 20</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/five-stage-workflow/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb"><a href="../../index.html">首页</a><span>/</span><a href="../../index.html#models">模型目录</a><span>/</span><span>五阶段人机工作流</span></div>
+      <p class="eyebrow">20 · 第5层 工作流与决策控制</p>
+      <h1 class="page-title">五阶段人机工作流<br><span class="accent">Human-AI Workflow</span></h1>
+      <p class="page-copy">一个任务从开始到交付，不是每一步都让 AI 做，也不是每一步都由人硬扛。关键是让正确的一方在正确阶段做正确的事。</p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/five-stage-workflow/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>人机分工矩阵回答“什么给 AI，什么留给人”；五阶段工作流回答“什么时候让 AI 介入”。同一个任务在不同阶段，人和 AI 的角色会变化。</p>
+          <p>如果一开始目标没定义清楚，AI 后面越努力，结果越偏。相反，如果验证和交付阶段没有人把关，AI 的错误会被包装成完整成果。</p>
+        </section>
+
+        <section class="panel">
+          <h2>五个阶段</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>目标定义 Define</strong><p>人主导。明确目标、成功标准和约束，AI 做记录员和提问者。</p></div>
+            <div class="domain-item"><strong>资料收集 Research</strong><p>AI 主导。收集、整理、归类信息，人设定范围和质量标准。</p></div>
+            <div class="domain-item"><strong>方案生成 Generate</strong><p>人机协作。AI 生成多个方向，人选择、删减和定调。</p></div>
+            <div class="domain-item"><strong>验证修改 Verify</strong><p>人主导。用 SIFT、双通道、反向验证检查事实、逻辑和风险。</p></div>
+            <div class="domain-item"><strong>交付复盘 Deliver</strong><p>人主导。人对最终输出负责，AI 辅助整理复盘和下次优化点。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>阶段速查</h2>
+          <table class="model-table">
+            <thead><tr><th>阶段</th><th>AI 角色</th><th>人的控制点</th></tr></thead>
+            <tbody>
+              <tr><td>目标定义</td><td>记录员、提问者</td><td>确认任务目标是否正确。</td></tr>
+              <tr><td>资料收集</td><td>研究员</td><td>确认来源范围和质量标准。</td></tr>
+              <tr><td>方案生成</td><td>助理、陪练</td><td>选择方向，保留判断。</td></tr>
+              <tr><td>验证修改</td><td>审稿人、执行者</td><td>核查事实、逻辑和风险。</td></tr>
+              <tr><td>交付复盘</td><td>助理、记录员</td><td>最终发布和责任承担。</td></tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请把这个任务拆成“目标定义、资料收集、方案生成、验证修改、交付复盘”五个阶段。每个阶段请说明 AI 应该做什么、人必须确认什么、以及进入下一阶段前的检查点。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>五阶段工作流适合有明确开始和结束的知识工作，不适合所有紧急场景。快速变化时，可以切换到 OODA 循环。</p>
+          <p>阶段划分不是为了增加流程，而是为了明确控制点。小任务可以快速走一遍，大任务才需要完整展开。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录把真实任务拆成五阶段，并安排 AI 介入与人工把关的案例。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 周报流程重构</span>
+              <h3>从一口气写周报，到五阶段人机协作</h3>
+              <p>把周报任务拆成定义、收集、生成、验证、交付，让 AI 加速材料处理，人保留判断和发布责任。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>20</p><p><strong>层面：</strong>第5层 · 工作流与决策控制</p><p><strong>状态：</strong>已完成</p><p><strong>领域：</strong></p>
+          <div class="model-tags"><span class="tag">工作流设计</span><span class="tag">项目管理</span><span class="tag">任务管理</span><span class="tag">效率提升</span></div>
+        </section>
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../human-ai-division/index.html">10 · 人机分工矩阵</a>
+            <a href="../work-task-augmentation/index.html">06 · 工作与任务增强模型</a>
+            <a href="../human-in-the-loop/index.html">22 · HITL人在回路原则</a>
+            <a href="../sift-verification/index.html">16 · SIFT信息核查框架</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="site-shell">AI 人机协同模型库 · 五阶段人机工作流</div></footer>
+</body>
+</html>

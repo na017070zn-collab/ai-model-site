@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>反向验证法 | AI 人机协同模型库</title>
+  <meta name="description" content="让 AI 从反方向找漏洞、反例和最可能出错的地方。">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">AI</span>
+        <span class="brand-name">人机协同模型库</span>
+        <span class="brand-note">模型 18</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a class="nav-link" href="../../index.html#layers">框架</a>
+        <a class="nav-link" href="../../index.html#models">模型目录</a>
+        <a class="nav-link" href="../../slides/reverse-verification/index.html">网页 PPT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero site-shell">
+      <div class="breadcrumb">
+        <a href="../../index.html">首页</a>
+        <span>/</span>
+        <a href="../../index.html#models">模型目录</a>
+        <span>/</span>
+        <span>反向验证法</span>
+      </div>
+      <p class="eyebrow">18 · 第4层 输出验证与判断</p>
+      <h1 class="page-title">反向验证法<br><span class="accent">Reverse Verification</span></h1>
+      <p class="page-copy">
+        不要问 AI“你确定吗”。更有效的方式，是让它假设答案有错，然后主动找漏洞、反例和遗漏。
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="../../slides/reverse-verification/index.html">打开网页 PPT</a>
+        <a class="button secondary" href="../../index.html#models">返回模型目录</a>
+      </div>
+    </section>
+
+    <section class="site-shell detail-layout">
+      <article class="article">
+        <section class="panel">
+          <h2>为什么重要</h2>
+          <p>AI 对自己的输出常常很自信，所以“你确定吗”并不是一个好问题。它可能只是用更坚定的语气重复原答案。</p>
+          <p>反向验证法改变任务模式：不再让 AI 证明自己对，而是让它专门找哪里可能错。找漏洞和给答案，是两种完全不同的认知姿态。</p>
+        </section>
+
+        <section class="panel">
+          <h2>三步法</h2>
+          <div class="domain-list">
+            <div class="domain-item"><strong>分离</strong><p>最好新开会话、换模型，或至少切换成全新的审稿人/质疑者角色。</p></div>
+            <div class="domain-item"><strong>反向</strong><p>明确要求找漏洞，而不是泛泛评估质量或确认正确。</p></div>
+            <div class="domain-item"><strong>迭代</strong><p>修复漏洞后，再用新的通道重新验证，直到风险明显降低。</p></div>
+            <div class="domain-item"><strong>标记</strong><p>把不可修复或仍不确定的地方交给人判断，而不是让 AI 强行收口。</p></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>反向提问表</h2>
+          <table class="model-table">
+            <thead>
+              <tr>
+                <th>需求</th>
+                <th>正向提问</th>
+                <th>反向提问</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>验证方案</td>
+                <td>这个方案好吗？</td>
+                <td>如果你是评委，必须找出 3 个致命缺陷，会是什么？</td>
+              </tr>
+              <tr>
+                <td>验证数据</td>
+                <td>这些数据准确吗？</td>
+                <td>假设至少一条数据是错的，最可疑的是哪一条？</td>
+              </tr>
+              <tr>
+                <td>验证推理</td>
+                <td>这个推理有问题吗？</td>
+                <td>请从反方向证明这个推理不成立。</td>
+              </tr>
+              <tr>
+                <td>验证完整性</td>
+                <td>有没有遗漏？</td>
+                <td>如果公开发布，读者最可能提出什么反对意见？</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="prompt-box">
+            <strong>提示词模板</strong>
+            <p>请作为严苛审稿人，假设以下内容至少存在 3 个问题。请从事实、逻辑、遗漏、风险和适用边界五个方面找漏洞，并按严重程度排序。不要为了礼貌而降低批判强度。</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>局限与偏差</h2>
+          <p>反向验证可能制造过度怀疑。不是每个被指出的问题都是真的问题，你需要判断哪些漏洞重要、哪些只是理论上可能。</p>
+          <p>同一模型在同一对话里反向验证，仍可能受原推理路径影响。高风险输出最好结合双通道审查。</p>
+        </section>
+
+        <section class="panel">
+          <h2>实战案例库</h2>
+          <p>这里收录让 AI 从反方向审查方案、数据、逻辑和内容完整性的案例。</p>
+          <div class="case-library">
+            <a class="case-card" href="cases/case-01/index.html">
+              <span class="case-card-meta">案例 01 · 方案漏洞审查</span>
+              <h3>不要问方案好不好，直接找致命缺陷</h3>
+              <p>把“请评价方案”改成“假设方案会失败，最可能因为什么失败”，快速暴露关键风险。</p>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="side">
+        <section class="panel">
+          <h3>模型信息</h3>
+          <p><strong>编号：</strong>18</p>
+          <p><strong>层面：</strong>第4层 · 输出验证与判断</p>
+          <p><strong>状态：</strong>已完成</p>
+          <p><strong>领域：</strong></p>
+          <div class="model-tags">
+            <span class="tag">信息核查</span>
+            <span class="tag">批判性思维</span>
+            <span class="tag">质量管理</span>
+            <span class="tag">决策辅助</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>关联模型</h3>
+          <div class="related-list">
+            <a href="../dual-channel-review/index.html">17 · 双通道审查法</a>
+            <a href="../danger-signals/index.html">19 · 五个危险信号</a>
+            <a href="../sift-verification/index.html">16 · SIFT信息核查框架</a>
+            <a href="../socratic-questioning/index.html">15 · 苏格拉底追问法</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell">AI 人机协同模型库 · 反向验证法</div>
+  </footer>
+</body>
+</html>
